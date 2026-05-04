@@ -27,9 +27,11 @@ PIN entry screen. Uses `SecureStorage.verifyPin` to authenticate. Shows an error
 
 ### PinSetupScreen
 First-launch PIN creation. Requires a minimum of 4 digits and a confirmation entry. Saves via `SecureStorage.savePin`. Includes a `PinInfoIcon` explaining the per-session PIN model.
->
+> 
+<img width="250" height="500" alt="Screenshot_20260504_001818_ShiftMark" src="https://github.com/user-attachments/assets/5fc0ba85-cc4e-455c-a563-5ce60156d5d2" />
 
 ### TimelineScreen
+
 The main screen. Features:
 - Live countdown header showing time until auto-delete
 - `LazyColumn` of timestamp cards, newest first
